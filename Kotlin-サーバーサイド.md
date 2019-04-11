@@ -15,3 +15,7 @@
 ### HelloWorld
 
 [サーバーサイドをKotlinではじめてみた \- Qiita](https://qiita.com/up-tri/items/58750e1f8a44829490a6)
+
+### 環境構築
+
+[jooby\(kotlin\)の環境構築,swagger,docker化まで \- Qiita](https://qiita.com/diggymo/items/37eb7c36f63b965c3b7b)
