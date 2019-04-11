@@ -18,6 +18,7 @@
 
 ### 参考記事
 
+- [Kotlin server side frameworks](https://www.slideshare.net/KenYee2/kotlin-server-side-frameworks)
 - [Jooby の紹介と採用理由](https://www.mediamaxjapan.com/techblog/articles/why-we-choose-jooby/)
 
 ## セクション
