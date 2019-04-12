@@ -10,6 +10,7 @@
 ### ORM
 
 - [Exposed](https://github.com/JetBrains/Exposed)
+- [Hibernate](https://hibernate.org/)
 
 ### Template
 
