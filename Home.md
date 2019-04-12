@@ -12,6 +12,12 @@
 - [Exposed](https://github.com/JetBrains/Exposed)
 - [Hibernate](https://hibernate.org/)
   - 読み方：ハイバネート
+- [kwery](https://github.com/andrewoma/kwery)
+- [Doma2](https://github.com/domaframework)
+  - [サンプル](https://github.com/domaframework/kotlin-sample)
+  - [Kotlin Support](http://doma.readthedocs.io/ja/stable/kotlin-support)
+- [kotliquery](https://github.com/seratch/kotliquery)
+- [kotlin-nosql](https://github.com/cheptsov/kotlin-nosql)
 
 ### Template
 
