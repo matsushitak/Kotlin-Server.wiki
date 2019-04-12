@@ -7,8 +7,9 @@
 - [jooby](https://jooby.org/)
 - [Spark Framework](http://sparkjava.com/)
 
-
 ### DB
+
+- [Exposed](https://github.com/JetBrains/Exposed)
 
 ### Template
 
