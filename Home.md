@@ -7,7 +7,7 @@
 - [jooby](https://jooby.org/)
 - [Spark Java](http://sparkjava.com/)
 
-### DB
+### ORM
 
 - [Exposed](https://github.com/JetBrains/Exposed)
 
