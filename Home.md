@@ -1,11 +1,11 @@
-## 技術選定
+## フレームワーク
 
-### フレームワーク
+### Web
 
 - [Ktor](https://ktor.io/)
 - [Spring Boot](https://spring.io/projects/spring-boot)
 - [jooby](https://jooby.org/)
-- [Spark Framework](http://sparkjava.com/)
+- [Spark Java](http://sparkjava.com/)
 
 ### DB
 
