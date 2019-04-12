@@ -10,6 +10,7 @@
 ### ORM
 
 - [Exposed](https://github.com/JetBrains/Exposed)
+- [spring\-projects/spring\-data\-jpa](https://github.com/spring-projects/spring-data-jpa)
 - [Hibernate](https://hibernate.org/)
   - 読み方：ハイバネート
 - [kwery](https://github.com/andrewoma/kwery)
