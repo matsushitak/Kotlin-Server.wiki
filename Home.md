@@ -32,6 +32,7 @@
 - [Kotlin server side frameworks](https://www.slideshare.net/KenYee2/kotlin-server-side-frameworks)
 - [Jooby の紹介と採用理由](https://www.mediamaxjapan.com/techblog/articles/why-we-choose-jooby/)
 - [NewsPicks におけるサーバーサイド Kotlin 活用事例 – monzou – Medium](https://medium.com/@monzou/newspicks-kotlin-server-18804392946f)
+- [サーバサイドKotlinをはじめよう。Ktor Tips集をまとめた。 \- 平日インプット週末アウトプットぶろぐ](https://blog.soushi.me/entry/2018/12/22/003711)
 
 ## セクション
 
