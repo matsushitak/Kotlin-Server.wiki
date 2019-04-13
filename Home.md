@@ -34,6 +34,10 @@
 - [NewsPicks におけるサーバーサイド Kotlin 活用事例 – monzou – Medium](https://medium.com/@monzou/newspicks-kotlin-server-18804392946f)
 - [サーバサイドKotlinをはじめよう。Ktor Tips集をまとめた。 \- 平日インプット週末アウトプットぶろぐ](https://blog.soushi.me/entry/2018/12/22/003711)
 
+### サンプルコード
+
+- [arun0009/kotlin\-ktor\-exposed\-sample\-api: Kotlin Ktor Exposed SQL Immutable DB Rest API](https://github.com/arun0009/kotlin-ktor-exposed-sample-api)
+
 ## セクション
 
 ### HelloWorld
