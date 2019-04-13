@@ -37,6 +37,7 @@
 ### サンプルコード
 
 - [arun0009/kotlin\-ktor\-exposed\-sample\-api: Kotlin Ktor Exposed SQL Immutable DB Rest API](https://github.com/arun0009/kotlin-ktor-exposed-sample-api)
+- [Development of a RESTful application using Kotlin's Ktor](https://blog.tlsantana.com/2018/01/02/development-of-a-restful-ish-application-using-kotlins-ktor/)
 
 ## セクション
 
